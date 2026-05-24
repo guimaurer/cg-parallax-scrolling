@@ -1,0 +1,9 @@
+# Configurações locais
+.claude/
+
+# Configurações do editor
+.vscode/
+
+# Arquivos temporários e de build
+*.log
+*.tmp
